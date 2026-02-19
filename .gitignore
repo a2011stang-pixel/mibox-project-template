@@ -1,0 +1,24 @@
+node_modules/
+dist/
+.wrangler/
+.dev.vars
+.env
+*.log
+
+# Coverage
+coverage/
+
+# Playwright
+playwright-report/
+test-results/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code state (session-specific)
+.claude/state/

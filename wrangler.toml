@@ -1,0 +1,30 @@
+# ─── Update these values for your project ───
+name = "mibox-PROJECT_NAME-api"
+main = "src/index.ts"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+# account_id = "YOUR_ACCOUNT_ID"
+
+[vars]
+# Non-secret environment variables go here
+# JWT_EXPIRES_IN = "8h"
+
+# ─── D1 Database ───
+[[d1_databases]]
+binding = "DB"
+database_name = "mibox-PROJECT_NAME"
+database_id = "CREATE_WITH_wrangler_d1_create"
+
+# ─── KV Namespace (rate limiting, feature flags, etc.) ───
+# [[kv_namespaces]]
+# binding = "KV"
+# id = "CREATE_WITH_wrangler_kv_namespace_create"
+
+# ─── R2 Bucket (backups, file storage) ───
+# [[r2_buckets]]
+# binding = "BACKUPS"
+# bucket_name = "mibox-PROJECT_NAME-backups"
+
+# ─── Cron Triggers ───
+# [triggers]
+# crons = ["0 8 * * *"]
