@@ -21,7 +21,7 @@
     "db:migrate:remote": "wrangler d1 migrations apply DB --remote"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^4.20241230.0",
+    "@cloudflare/workers-types": "^4.20260228.0",
     "@eslint/js": "^9.17.0",
     "@playwright/test": "^1.49.0",
     "@vitest/coverage-v8": "^2.1.9",
